@@ -214,11 +214,57 @@
             <div class="project-grid">
                 <article class="reveal">
                     <h3>Pairs Trading Backtester</h3>
-                    <p>Built a backtesting engine in C++ and Python to evaluate statistical arbitrage (pairs trading) strategies against historical market data.</p>
+                    <p>Backtesting engine for statistical-arbitrage pairs strategies: a C++ core computes rolling z-score signals and P&amp;L, Python fetches and plots market data, and a Blazor dashboard runs backtests from the browser. Ships as one multi-stage Docker image.</p>
                     <div class="tags">
                         <span class="pill small">C++</span>
                         <span class="pill small">Python</span>
+                        <span class="pill small">C# / Blazor</span>
+                        <span class="pill small">Docker</span>
                     </div>
+                    <a class="project-link" href="https://github.com/henrykoehn/quant-pairs" target="_blank" rel="noopener">View on GitHub &rarr;</a>
+                </article>
+                <article class="reveal">
+                    <h3>Options Paper-Trading Bot</h3>
+                    <p>Trades QQQ options on an Alpaca paper account with an opening-range breakout strategy. Includes a backtester using real historical option prices, a test-first build, and multi-arch Docker images published by GitHub Actions.</p>
+                    <div class="tags">
+                        <span class="pill small">Python</span>
+                        <span class="pill small">Alpaca API</span>
+                        <span class="pill small">pytest</span>
+                        <span class="pill small">GitHub Actions</span>
+                    </div>
+                    <a class="project-link" href="https://github.com/henrykoehn/trading" target="_blank" rel="noopener">View on GitHub &rarr;</a>
+                </article>
+                <article class="reveal">
+                    <h3>UFC Fight Predictor</h3>
+                    <p>ML pipeline predicting fight outcomes from 7,000+ bouts using L1-regularized logistic regression with time-series cross-validation and SHAP interpretability, comparing models with and without betting-market odds.</p>
+                    <div class="tags">
+                        <span class="pill small">Python</span>
+                        <span class="pill small">Scikit-Learn</span>
+                        <span class="pill small">SHAP</span>
+                        <span class="pill small">Pandas</span>
+                    </div>
+                    <a class="project-link" href="https://github.com/henrykoehn/UFC-ML-Project" target="_blank" rel="noopener">View on GitHub &rarr;</a>
+                </article>
+                <article class="reveal">
+                    <h3>Recruiter Connect</h3>
+                    <p>Ranks recruiter contacts at a target company against your resume using a local LLM, with a fit score, rationale, and a drafted connection note for each. Command-line and Streamlit interfaces.</p>
+                    <div class="tags">
+                        <span class="pill small">Python</span>
+                        <span class="pill small">Ollama</span>
+                        <span class="pill small">Streamlit</span>
+                        <span class="pill small">Pydantic</span>
+                    </div>
+                    <a class="project-link" href="https://github.com/henrykoehn/recruiter-connect" target="_blank" rel="noopener">View on GitHub &rarr;</a>
+                </article>
+                <article class="reveal">
+                    <h3>API Gateway (learning project)</h3>
+                    <p>Reverse proxy in Go with JWT auth, per-route token-bucket rate limiting, a circuit breaker with active health checks, and Prometheus metrics. Built with Claude Code to learn how gateway internals work.</p>
+                    <div class="tags">
+                        <span class="pill small">Go</span>
+                        <span class="pill small">Prometheus</span>
+                        <span class="pill small">Docker</span>
+                    </div>
+                    <a class="project-link" href="https://github.com/henrykoehn/api-gateway" target="_blank" rel="noopener">View on GitHub &rarr;</a>
                 </article>
                 <article class="reveal">
                     <h3>Machine Learning Pilot Research</h3>
@@ -233,7 +279,7 @@
             </div>
             <div class="publication reveal">
                 <h3>Publication</h3>
-                <p><strong>Co-Author</strong> — "Machine Learning-Based Prediction of Infant Hypoglycemia." Manuscript in preparation with University of Iowa Stead Family Children's Hospital clinicians; planned submission to <em>Hospital Pediatrics</em>, September 2026.</p>
+                <p><strong>Co-Author</strong> — "Machine Learning-Based Prediction of Infant Hypoglycemia." Manuscript under review, with University of Iowa Stead Family Children's Hospital clinicians.</p>
             </div>
         </section>
     </main>
